@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>传火账本 · 洛克王国世界</title>
+<link rel="stylesheet" href="style.css"><main><header><div><small>洛克王国世界　/　赛季通行证</small><h1>传火账本</h1></div><div><span id="status"></span> <button id="save">保存到浏览器</button></div></header>
+<article><div id="stats" class="stats"></div><p id="rules"></p></article>
+<div class="grid"><section id="editor"><h2>01　报名名单</h2><p>人数包含车头。车头必须拿 A，两线分别按 A → B → A 交替。包分配自动补空位。</p>
+<div class="bar"><label>A 物品 <input style="width:108px" id="itemA" maxlength="16" placeholder="物品 A"></label><label>B 物品 <input style="width:108px" id="itemB" maxlength="16" placeholder="物品 B"></label></div>
+<div class="bar"><label>基础 <input id="b" type="number" min="0" max="200" value="4"></label><label>高级 <input id="h" type="number" min="0" max="200" value="2"></label><button id="apply">应用人数</button></div>
+<p id="hint" class="warn"></p><div class="bar">唯一车头<select id="leader" aria-label="车头"></select></div><p>有高级需求时，从高级成员里选车头。全基础团由一名基础成员开车。</p>
+<div id="list"></div><div class="bar"><button id="basic">＋ 基础成员</button><button id="high">＋ 高级成员</button><button id="reset">六人示例</button></div>
+<p>中间人付游戏券款，只转分摊款给车头。每条线最后一人不付游戏，将券款和分摊款一起转给车头。</p>
+<div class="bar"><label><input type="checkbox" id="auto"> 自动保存到本浏览器</label></div><p>本地文件请保持路径和浏览器不变。物品名称和选择随名单一起保存。</p></section>
+<div><section><h2>02　传券顺序</h2><div id="chain"></div><p>箭头指向接券人。标有「自动」的是包分配结果。物品 A/B 只影响顺序，接力价仍为基础 40 元、高级 80 元。</p></section>
+<section><div class="bar"><h2>03　逐人转账</h2><button class="primary" id="copy">复制群公告</button><button onclick="window.print()">打印</button></div><p>只转给车头，不用再给上一位转账。</p><div id="summary"></div><div id="payments"></div><details id="preview"><summary>查看或手动复制群公告</summary><textarea readonly id="text"></textarea></details></section></div></div></main>
+<script src="app.js"></script></html>
